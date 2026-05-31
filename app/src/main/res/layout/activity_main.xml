@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFDF9">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🥚 Egg Boil Timer"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#2C2C2A"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How do you want your egg?"
+        android:textSize="14sp"
+        android:textColor="#888780"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnSoft"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Soft Boiled  •  6 min"
+        android:textSize="15sp"
+        android:backgroundTint="#FAECE7"
+        android:textColor="#712B13"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnMedium"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Medium Boiled  •  8 min"
+        android:textSize="15sp"
+        android:backgroundTint="#FAEEDA"
+        android:textColor="#633806"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnHard"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Hard Boiled  •  10-12 min"
+        android:textSize="15sp"
+        android:backgroundTint="#E1F5EE"
+        android:textColor="#085041"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvStageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#2C2C2A"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvStageDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="14sp"
+        android:textColor="#888780"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvEggEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="64sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#2C2C2A"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="12dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#D85A30"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="13sp"
+        android:textColor="#714413"
+        android:background="#FAECE7"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="48dp"
+            android:text="Start"
+            android:backgroundTint="#D85A30"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="48dp"
+            android:text="Reset"
+            android:backgroundTint="#F1EFE8"
+            android:textColor="#2C2C2A"/>
+
+    </LinearLayout>
+
+</LinearLayout>
